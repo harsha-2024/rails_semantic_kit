@@ -1,0 +1,11 @@
+<div id="rsk_results">
+  <h3>Results</h3>
+  <ul>
+    <% results.each do |row| %>
+      <li>
+        <strong>doc:</strong> <%= row.rsk_document_id %>
+        <em>(distance: <%= row.try(:distance) || 'n/a' %>)</em>
+      </li>
+    <% end %>
+  </ul>
+</div>
